@@ -53,4 +53,4 @@ CCS06-MODULE-1/
 
 **Course:** CCS06 – Web Development Foundations  
 **Institution:** Angeles University Foundation  
-**Program:** Bachelor of Science in Information Technology
+**Program:** Bachelor of Science in Computer Science
